@@ -1,0 +1,41 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HUNTERZ Link Hider</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🔗 Link Hider</h1>
+    <label for="redirectInput">Redirect URL</label>
+    <input type="text" id="redirectInput" placeholder="https://your-link.com" />
+
+    <p>Select Shortener Service</p>
+    <div class="shortener-options">
+      <button class="shortener active" data-service="isgd">⚡ is.gd</button>
+      <button class="shortener" data-service="tinyurl">🔗 TinyURL</button>
+    </div>
+
+    <button id="generateBtn">Generate Link</button>
+
+    <div id="outputSection" class="hidden">
+      <p>🔍 Preview:</p>
+      <code id="previewOutput"></code>
+
+      <p>📎 Discord Formatted:</p>
+      <div class="discord-output">
+        <code id="discordOutput"></code>
+        <button id="copyBtn">📋 Copy</button>
+      </div>
+    </div>
+
+    <footer>
+      HUNTERZ #1 Premium Tool © 2023
+    </footer>
+  </div>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
